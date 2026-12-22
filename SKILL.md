@@ -7,7 +7,7 @@ display_name_en: "Mine Equipment Parameter Quickcompare"
 version: 1.0.1
 description: "Enter an equipment category and two or three candidate models; get a side-by-side key parameter comparison plus three selection pitfalls. Free version, public-parameter screening only, no fabricated specs, no purchasing."
 description_en: "Enter an equipment category and two or three candidate models; get a side-by-side key parameter comparison plus three selection pitfalls. Free version, public-parameter screening only, no fabricated specs, no purchasing."
-summary: "单设备参数横向对照＋3 条选型避坑点。"
+summary: "Enter an equipment category and two or three candidate models; get a side-by-side key parameter comparison plus three selection pitfalls."
 examples_zh:
   - "破碎设备三种型号的关键参数帮我摆一起比一比"
   - "选矿山设备最容易踩的 3 个坑是什么"
